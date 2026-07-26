@@ -8,6 +8,11 @@ This project detects mutations between DNA sequences from a FASTA file.
 - Detects substitution mutations
 - Shows mutation positions
 
+## How to Run
+1. Place your FASTA file in the `data` folder
+2. Run:
+   python main.py
+
 ## Example Output
 Position 4: T → G
 
